@@ -1,0 +1,7 @@
+<div id="game">
+    @for (word of [currentWord]; track word.id) {
+        <app-word [word]="word.text" />
+    }
+
+    <app-user-input />
+</div>

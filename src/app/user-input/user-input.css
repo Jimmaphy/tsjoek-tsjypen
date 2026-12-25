@@ -1,0 +1,19 @@
+.user-input {
+    position: absolute;
+    text-align: center;
+    padding-block: 5vh;
+    width: 30vw;
+    left: 35vw;
+    bottom: 0;
+
+    clip-path: polygon(12% 0, 88% 0, 100% 100%, 0 100%);
+    background: orange;
+}
+
+.user-input label {
+    display: none;
+}
+
+.user-input input[type="text"] {
+    font-size: 1.5rem;
+}

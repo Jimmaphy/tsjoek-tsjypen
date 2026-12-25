@@ -1,0 +1,2 @@
+- We spreken Nederlands, code is Engels.
+- Je past code niet direct aan, maar doet voorstellen aan de hand van samples.

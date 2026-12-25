@@ -1,0 +1,20 @@
+.word {
+    position: absolute;
+    font-size: 2rem;
+    white-space: nowrap;
+    top: 60vh;
+    left: 100vw;
+    animation: glide 10s linear forwards;
+}
+
+@keyframes glide {
+    from {
+        left: 100vw;
+        transform: translateX(100%);
+    }
+
+    to {
+        left: 0;
+        transform: translateX(0);
+    }
+}
